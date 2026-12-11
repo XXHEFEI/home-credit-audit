@@ -13,7 +13,7 @@ We audited the domain-feature LightGBM model from Will Koehrsen’s public Home 
 | Final report | [Home_Credit_Audit_Final_Report.pdf](03_final/Home_Credit_Audit_Final_Report.pdf) |
 | Audit notebook | [home_credit_baseline_local.ipynb](03_final/home_credit_baseline_local.ipynb) |
 | Final presentation slides | [NYU_CAS_Home_Credit_Audit_Presentation (1).pdf](03_final/NYU_CAS_Home_Credit_Audit_Presentation%20%281%29.pdf) |
-| Presentation video | [FinalPre.MOV](03_final/FinalPre.MOV) |
+| Presentation video | Submit separately on Gradescope |
 
 The notebook’s **Final report audit** section contains the subgroup analysis, threshold sensitivity and bootstrap intervals, external-score ablation, calibration, and seed sensitivity. Saved results are available in [audit_outputs](audit_outputs/), including the [model comparison](audit_outputs/final_model_comparison.csv), [age-by-gender metrics](audit_outputs/final_age_gender_metrics.csv), [calibration](audit_outputs/final_gender_calibration.csv), and [seed comparison](audit_outputs/final_seed_stability.csv).
 
